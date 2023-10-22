@@ -1,3 +1,7 @@
+## Resources:  
+https://chat.openai.com/share/634a532c-d44a-4e5a-9be5-7a39b11c08c3  
+https://opensource.com/resources/what-bash   
+
 # Bash (Bourne-Again Shell)
 
 Bash, short for "Bourne-Again Shell," is a popular Unix shell and scripting language used in Unix-based operating systems like Linux and macOS. It serves as a command-line interface for users to interact with their systems.
@@ -39,6 +43,3 @@ To check if your system is running a Bash shell, use this command in the termina
 ```shell
 echo $0      
 
-## Resources:  
-https://chat.openai.com/share/634a532c-d44a-4e5a-9be5-7a39b11c08c3  
-https://opensource.com/resources/what-bash   
