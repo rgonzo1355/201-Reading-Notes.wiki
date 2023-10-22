@@ -37,7 +37,8 @@ Bash locates and runs commands through these steps:
 To check if your system is running a Bash shell, use this command in the terminal:
 
 ```shell
-echo $0
+echo $0   
+
 ## Resources:  
 https://chat.openai.com/share/634a532c-d44a-4e5a-9be5-7a39b11c08c3  
 https://opensource.com/resources/what-bash   
