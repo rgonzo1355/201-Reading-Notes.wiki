@@ -49,3 +49,4 @@ System Restore is helpful for many issues but doesn't work for every problem. Ke
 
 Resources:  
 https://www.lifewire.com/how-to-use-system-restore-in-windows-2626131  
+https://chat.openai.com/share/16f4ca92-8524-4e03-8b48-1acd330c627b
