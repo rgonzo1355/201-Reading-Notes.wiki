@@ -1,4 +1,5 @@
 Studying issue-tracking systems is essential because it helps us manage and solve problems efficiently. Issue-tracking systems are like digital operatives that allow organizations to track and resolve all sorts of challenges. This knowledge is crucial because it empowers us to identify, address, and prevent issues in a structured way. 
+
 # 1. What role does the help desk professional play within an organization, particularly about customers?
 Help desk people are the front-facing team for tech support. They are the ones you call when something goes wrong with your computer. You feel good about the whole company when they do their job well. So, they need to be good with technical stuff and friendly to customers.
 
