@@ -1,3 +1,4 @@
+I'm switching to a career in IT, and what I'm learning right now is crucial. It's like building the foundation for a strong IT career. The stuff I'm studying helps me understand how computers and systems work, and ensuring everything runs smoothly is essential. This module is like the first stepping stone towards my IT dream job.
 # Command Line Tools and Troubleshooting
 
 ## 1. Listing Files in the Current Directory
