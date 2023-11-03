@@ -62,5 +62,6 @@ Cultural norms should be considered when developing data backup and disaster rec
 
 **References:**
 
-- [NinjaOne Blog - What is Backup and Disaster Recovery](https://www.ninjaone.com/blog/what-is-backup-and-disaster-recovery-and-why-do-you-need-it/)
-- [Veeam Blog - How to Get Started with Veeam Backup](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
+1. [NinjaOne Blog - What is Backup and Disaster Recovery](https://www.ninjaone.com/blog/what-is-backup-and-disaster-recovery-and-why-do-you-need-it/)
+2. [Veeam Blog - How to Get Started with Veeam Backup](https://www.veeam.com/blog/how-to-get-started-with-veeam-backup-free-edition.html)
+3. [OpenAI ChatGPT](https://chat.openai.com/share/730a0a98-fda7-4506-a343-01db12ffa1bf)
