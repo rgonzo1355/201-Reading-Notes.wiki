@@ -7,7 +7,7 @@ This repository contains the solutions to the scripting and automation challenge
 The purpose of learning these skills is to enhance proficiency in operations and system administration. Scripting and automation play a crucial role in incorporating repetitive tasks, improving efficiency, and maintaining system reliability.
 
 ## What fundamental concepts did you learn in Ops 201?
-Ops 201 introduced fundamental concepts that I got to learn such as:
+Ops 201 introduced several fundamental concepts that contributed to my learning such as:
 - Shell scripting basics
 - Automation techniques
 - Task scheduling
