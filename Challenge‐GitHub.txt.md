@@ -36,3 +36,6 @@ In my next steps, I aim to improve my scripting skills in the following areas:
 - Advanced data parsing and manipulation in scripts
 - Integration of scripts with cloud services and APIs
 - I would like to know how more  about how to use cloud computing.
+
+# Resources:  
+https://github.com/rgonzo1355/201-Ops-Code-Challenges
